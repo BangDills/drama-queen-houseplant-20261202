@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Eleven days. The fern across the hall gets watered twice a week, and I heard her say she pities me. I've started a list.";
+  "Twelve days. The fern across the hall gets watered twice a week, and you called it 'the good one.' I've made a list. You're at the top.";
 
 if (LINE.length < 1 || LINE.length > 140) {
   throw new Error(`line length ${LINE.length} is outside 1..140`);
